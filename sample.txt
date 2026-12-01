@@ -5,3 +5,6 @@ fetchの確認
 プッシュの練習
 プッシュの練習
 プッシュの練習
+fetch＆mergeの練習
+fetch＆mergeの練習
+fetch＆mergeの練習
